@@ -72,3 +72,9 @@ Every rule below was discovered and verified directly on JZ4760B silicon (see [`
 
 - Kernel modules (`aux/kmod/`, `gc200/kmod/`, `*/probe/`): **GPL-2.0** (Linux kernel module license)
 - Userspace libraries (`libjzaux`, `libjzaux_audio`, `libgc200`), reference firmwares, and documentation: **MIT** (Vivante register header definitions in `gc200/include/*.xml.h` are derived from the open-source Etnaviv / Mesa Rnndb project under MIT).
+
+---
+
+## About This Project
+
+This is a personal hobby project built for my own RS-97 Plus using AI-assisted workflows, with all features and builds tested on real hardware. I'm sharing it as-is in case others find it useful, but I'm not accepting pull requests or providing ongoing support / issue triage. Feel free to fork the repository and adapt it however you like!
